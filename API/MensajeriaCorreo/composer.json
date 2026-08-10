@@ -1,0 +1,18 @@
+{
+    "name": "apvalledupar/mensajeria-correo",
+    "description": "Modulo portable de envio de codigos de verificacion por correo (2FA y recuperacion de contrasena)",
+    "type": "library",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.10"
+    },
+    "suggest": {
+        "vlucas/phpdotenv": "^5.6 - para cargar la configuracion SMTP desde un archivo .env",
+        "ext-pdo_firebird": "Necesario solo si usas FirebirdConfigProvider (SP CORREO_BUSCA_X_ID)"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\Correo\\": "src/"
+        }
+    }
+}
