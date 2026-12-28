@@ -20,6 +20,7 @@ import { EliminacionDatos } from "./pages/EliminacionDatos.jsx";
 import { TratamientoDatos } from "./pages/TratamientoDatos.jsx";
 import { SeguridadInformacion } from "./pages/SeguridadInformacion.jsx";
 import { Cookies } from "./pages/Cookies.jsx";
+import { TerminosConelecVehiculos } from "./pages/TerminosConelecVehiculos.jsx";
 import { AnalisisRequerimiento } from "./pages/AnalisisRequerimiento.jsx";
 import { PlanificacionProyecto } from "./pages/PlanificacionProyecto.jsx";
 import { DesarrolloProyecto } from "./pages/DesarrolloProyecto.jsx";
@@ -56,6 +57,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
                 <Route path="/legal/tratamiento-de-datos-personales" element={<TratamientoDatos />} />
                 <Route path="/legal/seguridad-de-la-informacion" element={<SeguridadInformacion />} />
                 <Route path="/legal/cookies" element={<Cookies />} />
+                <Route path="/legal/terminos-conelec-vehiculos" element={<TerminosConelecVehiculos />} />
                 <Route path="/metodologia/analisis" element={<AnalisisRequerimiento />} />
                 <Route path="/metodologia/planificacion" element={<PlanificacionProyecto />} />
                 <Route path="/metodologia/desarrollo" element={<DesarrolloProyecto />} />

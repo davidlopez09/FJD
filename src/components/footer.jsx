@@ -38,6 +38,12 @@ export function Footer() {
                         </div>
                     </div>
                     <div className="iconos-content">
+                        <h2 className="footitu">Aplicaciones</h2>
+                        <div className="contac legal-links">
+                            <Link className="span5" to="/legal/terminos-conelec-vehiculos">Condiciones · Conelec Vehículos</Link>
+                        </div>
+                    </div>
+                    <div className="iconos-content">
                         <h2 className="footitu">Contáctanos</h2>
                         <div className="contac">
                             <div className="direcc">

@@ -14,15 +14,16 @@
 }
 @media (min-width: 1147px) {
     .Cabecera-ul {
-        gap: 0.25rem;
+        gap: 0.15rem;
     }
     .Cabecera-li a {
-        padding: 0.3rem 0.55rem;
-        font-size: 0.98rem;
+        padding: 0.3rem 0.45rem;
+        font-size: 0.9rem;
+        white-space: nowrap;
     }
     .Cabecera-nav .button {
-        margin-left: 24px;
-        margin-right: 24px;
+        margin-left: 16px;
+        margin-right: 20px;
     }
 }
 .doc {
