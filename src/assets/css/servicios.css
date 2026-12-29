@@ -230,13 +230,25 @@
     }
 
     .cards-container {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
 
+    /* Las dos caras comparten celda: la tarjeta crece con su contenido
+       y no se monta sobre la siguiente */
     .card {
-        height: 400px;
+        display: grid;
+        height: auto;
+        min-height: 400px;
         max-width: 100%;
+    }
+
+    .card .face {
+        position: relative;
+        grid-area: 1 / 1;
+        box-sizing: border-box;
+        height: auto;
+        min-width: 0;
     }
 
     .front-image {
@@ -250,7 +262,7 @@
     }
 
     .card {
-        height: 480px;
+        min-height: 480px;
     }
 
     .back-title {
