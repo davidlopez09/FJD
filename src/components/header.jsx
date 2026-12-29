@@ -26,6 +26,7 @@ const legalNav = [
     { label: "Tratamiento de datos", href: "/legal/tratamiento-de-datos-personales" },
     { label: "Seguridad", href: "/legal/seguridad-de-la-informacion" },
     { label: "Cookies", href: "/legal/cookies" },
+    { label: "Conelec Vehículos", href: "/legal/terminos-conelec-vehiculos" },
 ];
 
 const metodologiaNav = [

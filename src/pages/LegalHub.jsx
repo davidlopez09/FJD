@@ -42,6 +42,10 @@ export function LegalHub() {
                 <h3 id="política-de-cookies-y-tecnologías-de-almacenamiento"><Link to="/legal/cookies">Política de Cookies y Tecnologías de Almacenamiento</Link></h3>
                 <p>Qué cookies y mecanismos de almacenamiento utilizamos y por qué no empleamos publicidad, analítica de terceros ni perfilamiento. <em>Versión 1.0 · Vigente desde el 27 de julio de 2026</em></p>
                 <hr />
+                <h2 id="condiciones-por-aplicacion">Condiciones por aplicación</h2>
+                <h3 id="condiciones-del-servicio-conelec-vehiculos"><Link to="/legal/terminos-conelec-vehiculos">Condiciones del Servicio · Conelec Vehículos</Link></h3>
+                <p>Condiciones de uso de la aplicación móvil Conelec Vehículos (Android): acceso autorizado, uso permitido, datos, respaldos, permisos y soporte. <em>Versión 1.0 · Vigente desde el 28 de diciembre de 2026</em></p>
+                <hr />
                 <h2 id="lo-esencial-en-cuatro-puntos">Lo esencial, en cuatro puntos</h2>
                 <p><strong>La información de nuestros clientes es de nuestros clientes.</strong> Cuando operamos una plataforma por cuenta de una empresa o entidad, actuamos como Encargados del Tratamiento. No somos propietarios de esa información, no la usamos para fines propios y no la comercializamos.</p>
                 <p><strong>No hacemos publicidad ni perfilamiento.</strong> Nuestras aplicaciones no muestran anuncios, no recopilan identificadores publicitarios y no construyen perfiles de comportamiento.</p>
